@@ -4,7 +4,7 @@ export default function CheckoutButton({ total }) {
   return (
     <div className="checkout-button">
       <p>Checkout</p>
-      <p className="right">{"$ " + total}</p>
+      <p className="right">{"$ " + total.toFixed(2)}</p>
     </div>
   );
 }
